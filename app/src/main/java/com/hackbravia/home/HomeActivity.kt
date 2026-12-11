@@ -379,7 +379,7 @@ class HomeActivity : Activity() {
         val copy=box(true).apply {gravity=Gravity.BOTTOM;setPadding(d(8),0,d(12),d(10))}
         hero.addView(copy,FrameLayout.LayoutParams(min(d(480),(resources.displayMetrics.widthPixels*0.51f).toInt()),-1,Gravity.BOTTOM or Gravity.START))
         val status=label("",12,muted).apply {setShadowLayer(d(4).toFloat(),0f,1f,Color.BLACK)}
-        val titleText=label(selectedArt?.title ?: "HackBravia",32,white,"sans-serif-condensed").apply {maxLines=2;ellipsize=android.text.TextUtils.TruncateAt.END;setShadowLayer(d(6).toFloat(),0f,2f,Color.BLACK)}
+        val titleText=label("",32,white,"sans-serif-condensed").apply {maxLines=2;ellipsize=android.text.TextUtils.TruncateAt.END;setShadowLayer(d(6).toFloat(),0f,2f,Color.BLACK)}
         val description=label("",15,muted).apply {maxLines=2;ellipsize=android.text.TextUtils.TruncateAt.END;setShadowLayer(d(4).toFloat(),0f,1f,Color.BLACK)}
         copy.addView(status);copy.addView(titleText,LinearLayout.LayoutParams(-1,-2).apply{topMargin=d(4)});copy.addView(description,LinearLayout.LayoutParams(-1,-2).apply{topMargin=d(4);bottomMargin=d(9)})
         val heroAction=label("Siguiente portada",15,white,"sans-serif-condensed").apply {gravity=Gravity.CENTER;background=shape("#70101822","#50FFFFFF",12)}
@@ -392,8 +392,10 @@ class HomeActivity : Activity() {
             active = item
             val generation = heroGeneration.incrementAndGet()
             val art = selectedArt
-            status.text = if (item == null) "Colección visual · rotación automática" else if(item.source=="dflix") "DFlix · fondo de colección" else "Reproducción reciente · fondo de colección"
-            titleText.text = item?.label ?: art?.title ?: "Sin portadas instaladas"
+            status.text = if (item == null) "" else if(item.source=="dflix") "DFlix" else "Reproducción reciente"
+            titleText.text = item?.label.orEmpty()
+            status.visibility = if (item == null) View.GONE else View.VISIBLE
+            titleText.visibility = if (item == null) View.GONE else View.VISIBLE
             description.text = item?.let { current ->
                 val app = apps.firstOrNull { it.activityInfo.packageName == current.owner }?.let(::appName)
                 listOfNotNull(app, current.episodeLabel).joinToString(" · ")
@@ -558,14 +560,6 @@ class HomeActivity : Activity() {
                 }
                 val thumb = ImageView(this).apply { scaleType = ImageView.ScaleType.CENTER_CROP }
                 card.addView(thumb, FrameLayout.LayoutParams(-1, -1))
-                card.addView(View(this).apply {
-                    background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
-                        intArrayOf(Color.TRANSPARENT, color("#DD090A0C")))
-                }, FrameLayout.LayoutParams(-1, d(52), Gravity.BOTTOM))
-                card.addView(label(art.title, 16, white, "sans-serif-condensed").apply {
-                    maxLines = 2
-                    setPadding(d(10), 0, d(10), d(8))
-                }, FrameLayout.LayoutParams(-1, -2, Gravity.BOTTOM))
                 ambient.first.addView(card, LinearLayout.LayoutParams(d(220), d(124)).apply { marginEnd = d(12) })
                 panel(card, ambient.second) {
                     selectedArt = art
