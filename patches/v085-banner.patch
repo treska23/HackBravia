@@ -1,0 +1,93 @@
+--- a/app/src/main/java/com/hackbravia/home/HomeActivity.kt
++++ b/app/src/main/java/com/hackbravia/home/HomeActivity.kt
+@@ -54,7 +54,19 @@
+     // Resolve focus from the live rows on every key press. No captured indices from
+     // a previous render and no automatic framework fall-through on DPAD events.
+     private fun live(v: View?) = v != null && v.isAttachedToWindow && v.isShown && v.isFocusable && v.isEnabled
+-    private fun focusContent(v: View?): Boolean = if (v != null && live(v)) v.requestFocus() else false
++    private fun restoreBanner(v: View) {
++        if (!::scroll.isInitialized || rows.firstOrNull()?.contains(v) != true) return
++        // The hero button sits at the bottom of the banner. Showing only its
++        // rectangle leaves the banner scrolled off screen; reveal the whole top.
++        scroll.post {
++            if (!isDestroyed && !isFinishing && live(v) && v.isFocused) scroll.scrollTo(0, 0)
++        }
++    }
++    private fun focusContent(v: View?): Boolean {
++        if (v == null || !live(v) || !v.requestFocus()) return false
++        restoreBanner(v)
++        return true
++    }
+     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+         val key = event.keyCode
+         if (key !in setOf(KeyEvent.KEYCODE_DPAD_LEFT, KeyEvent.KEYCODE_DPAD_RIGHT,
+@@ -88,16 +100,16 @@
+             // Return to the side menu only at the left edge, never launch anything.
+             focusContent(navigation.firstOrNull())
+         } else {
+-            HomeNavigation.move(available.map { it.size }, r, c, direction)?.let { target ->
+-                focusContent(available[target.row][target.column])
+-            }
++            val target = HomeNavigation.move(available.map { it.size }, r, c, direction)
++            if (target != null) focusContent(available[target.row][target.column])
++            else if (direction == HomeNavigation.Direction.UP && r == 0 && current != null) restoreBanner(current)
+         }
+         return true
+     }
+     override fun onBackPressed() {
+         // HOME is not a normal activity to dismiss. Keep a safe focus at the top.
+         focusContent(rows.firstOrNull()?.firstOrNull())
+-        if (::scroll.isInitialized) scroll.smoothScrollTo(0, 0)
++        if (::scroll.isInitialized) scroll.scrollTo(0, 0)
+     }
+     private fun panel(v:View,row:MutableList<View>,action:()->Unit) {
+         row.add(v)
+@@ -118,8 +130,11 @@
+                     // A refresh may have removed this card before the posted callback.
+                     // Let Android's scroll containers reveal the current descendant safely.
+                     if (!isDestroyed && !isFinishing && live(v) && v.isFocused && rows.any { v in it }) {
+-                        val bounds=Rect(0,0,v.width,v.height)
+-                        v.requestRectangleOnScreen(bounds, false)
++                        if (rows.firstOrNull() === row) scroll.scrollTo(0, 0)
++                        else {
++                            val bounds=Rect(0,0,v.width,v.height)
++                            v.requestRectangleOnScreen(bounds, false)
++                        }
+                     }
+                 }
+             }
+@@ -558,8 +573,8 @@
+                     showHero(null)
+                     main.removeCallbacks(rotateArt)
+                     main.postDelayed(rotateArt, artIntervalMs)
+-                    heroAction.requestFocus()
+-                    scroll.smoothScrollTo(0, 0)
++                    focusContent(heroAction)
++                    scroll.scrollTo(0, 0)
+                 }
+                 thumb.tag = art
+             }
+@@ -707,8 +722,8 @@
+         val inputs=rail("Entradas y sistema")
+         addTile(inputs.first,inputs.second,"HDMI · PS5 / PC","Selector de entradas"){chooseInput()}
+         addTile(inputs.first,inputs.second,"Ajustes","Configuración de HackBravia"){settings()}
+-        fun go(title:String){sectionTargets[title]?.firstOrNull()?.requestFocus() ?: heroAction.requestFocus()}
+-        val links=listOf<Pair<String,()->Unit>>("⌂" to {heroAction.requestFocus()},"▣" to {go("Continuar viendo")},"▶" to {go("Últimas de tus suscripciones · YouTube")},"♫" to {go("Lanzamientos de artistas seguidos · Spotify")},"▤" to {go("DFlix · Mi catálogo")},"▱" to {chooseInput()},"⚙" to {settings()})
++        fun go(title:String){sectionTargets[title]?.firstOrNull()?.requestFocus() ?: focusContent(heroAction)}
++        val links=listOf<Pair<String,()->Unit>>("⌂" to {focusContent(heroAction)},"▣" to {go("Continuar viendo")},"▶" to {go("Últimas de tus suscripciones · YouTube")},"♫" to {go("Lanzamientos de artistas seguidos · Spotify")},"▤" to {go("DFlix · Mi catálogo")},"▱" to {chooseInput()},"⚙" to {settings()})
+         for((i,link) in links.withIndex()){
+             val nav=label(link.first,25,white).apply{gravity=Gravity.CENTER;isFocusable=true;isClickable=true;contentDescription=listOf("Inicio","Continuar viendo","YouTube","Spotify","DFlix","Entradas HDMI","Ajustes")[i];background=shape("#00000000","#00000000",12)}
+             sidebar.addView(nav,LinearLayout.LayoutParams(-1,d(48)).apply{bottomMargin=d(5)});navigation.add(nav)
+--- a/app/build.gradle.kts
++++ b/app/build.gradle.kts
+@@ -6,8 +6,8 @@
+         applicationId = "com.hackbravia.home"
+         minSdk = 28
+         targetSdk = 35
+-        versionCode = 13
+-        versionName = "0.8.4-cuentas"
++        versionCode = 14
++        versionName = "0.8.5-banner"
+     }
+     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+     kotlinOptions { jvmTarget = "17" }
