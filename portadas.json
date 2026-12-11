@@ -7,7 +7,9 @@
     "width": 1696,
     "height": 954,
     "approvedFullscreen": true,
-    "sha256": "68e44c343e62c40db12e555d5b88415c214371c30b66f9c13cb20a27a4480601"
+    "sha256": "68e44c343e62c40db12e555d5b88415c214371c30b66f9c13cb20a27a4480601",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "evangelion.jpg",
@@ -17,7 +19,9 @@
     "width": 1120,
     "height": 630,
     "approvedFullscreen": true,
-    "sha256": "1569e86b169d8ff8f4a2e761955607e6a21cdb8e34c99fdd875f39cbba008e8a"
+    "sha256": "1569e86b169d8ff8f4a2e761955607e6a21cdb8e34c99fdd875f39cbba008e8a",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "ghost_shell.jpg",
@@ -27,7 +31,9 @@
     "width": 1920,
     "height": 1080,
     "approvedFullscreen": true,
-    "sha256": "01330b9067f13f902c8d85a7a50127b2de167dc98fbda737e067845c1d64b1f2"
+    "sha256": "01330b9067f13f902c8d85a7a50127b2de167dc98fbda737e067845c1d64b1f2",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "blade_runner_2049.jpg",
@@ -37,7 +43,9 @@
     "width": 1120,
     "height": 630,
     "approvedFullscreen": true,
-    "sha256": "22731b9264cc68dd0902d88b6ae4edb939ecc4ce9e350467437ee393f05d68f5"
+    "sha256": "22731b9264cc68dd0902d88b6ae4edb939ecc4ce9e350467437ee393f05d68f5",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "akira.jpg",
@@ -48,7 +56,9 @@
     "width": 1920,
     "height": 1080,
     "approvedFullscreen": true,
-    "sha256": "0847a0f02d2238b0d44d6a17f5b6d70b69c09a9f21a51c1efa98b64a82c0ce11"
+    "sha256": "0847a0f02d2238b0d44d6a17f5b6d70b69c09a9f21a51c1efa98b64a82c0ce11",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "wicked_city.jpg",
@@ -59,7 +69,9 @@
     "width": 1920,
     "height": 1080,
     "approvedFullscreen": true,
-    "sha256": "03b50baf6d46a7084bcc0124b4ac57c5c50cc503aa480ecf13eaf271ccc8da14"
+    "sha256": "03b50baf6d46a7084bcc0124b4ac57c5c50cc503aa480ecf13eaf271ccc8da14",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "ninja_scroll.jpg",
@@ -70,7 +82,9 @@
     "width": 1920,
     "height": 1080,
     "approvedFullscreen": true,
-    "sha256": "20236924e08bd64534f46ad1ec5f302682ef64a879b84b6969ea788d3dadcf80"
+    "sha256": "20236924e08bd64534f46ad1ec5f302682ef64a879b84b6969ea788d3dadcf80",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "patlabor_the_movie.jpg",
@@ -81,7 +95,9 @@
     "width": 960,
     "height": 540,
     "approvedFullscreen": true,
-    "sha256": "a15e974f6b160a3a91601a0032b03593b07fe6cd659acac97a7d620479cc723b"
+    "sha256": "a15e974f6b160a3a91601a0032b03593b07fe6cd659acac97a7d620479cc723b",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "gunbuster.jpg",
@@ -92,7 +108,9 @@
     "width": 1920,
     "height": 1080,
     "approvedFullscreen": true,
-    "sha256": "197de9fac207548076c2564231d09f95a5ac16a63ecb4ac0de6ade3a88a828dc"
+    "sha256": "197de9fac207548076c2564231d09f95a5ac16a63ecb4ac0de6ade3a88a828dc",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "fist_of_the_north_star.jpg",
@@ -104,7 +122,9 @@
     "height": 792,
     "approvedFullscreen": true,
     "sha256": "99f07219a755cb7a1cfe8764dac3206994b6b0f31c4508e5314045167b5c24f6",
-    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior"
+    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "perfect_blue.jpg",
@@ -116,7 +136,9 @@
     "height": 693,
     "approvedFullscreen": true,
     "sha256": "c999cd4d097bea6911fbc105ab54e8fa4f7385bb50eacfab90fec4837625f45b",
-    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior"
+    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "appleseed.jpg",
@@ -128,7 +150,9 @@
     "height": 648,
     "approvedFullscreen": true,
     "sha256": "96e493a47eab37a378e45ea718f963024b8bf5b1a42ed809dc8d36a890a9d0b8",
-    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior"
+    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   },
   {
     "file": "memories.jpg",
@@ -139,6 +163,8 @@
     "width": 1280,
     "height": 720,
     "approvedFullscreen": true,
-    "sha256": "086783151b3af88d27ca244f255e63e766818262ac3fe591852ae6f1edc0f973"
+    "sha256": "086783151b3af88d27ca244f255e63e766818262ac3fe591852ae6f1edc0f973",
+    "artworkSchema": 2,
+    "artworkKind": "promotional_art"
   }
 ]
