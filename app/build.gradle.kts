@@ -6,8 +6,8 @@ android {
         applicationId = "com.hackbravia.home"
         minSdk = 28
         targetSdk = 35
-        versionCode = 14
-        versionName = "0.8.5-banner"
+        versionCode = 15
+        versionName = "0.8.6-arte"
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
