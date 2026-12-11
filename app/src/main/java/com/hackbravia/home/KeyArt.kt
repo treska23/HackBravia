@@ -21,18 +21,21 @@ internal class KeyArt(private val context: Context) {
     fun refresh(): List<Cover> {
         val bundledNames = context.assets.list(FOLDER).orEmpty().filter(::isImage).sorted()
         val bundledTitles = titles { context.assets.open("$FOLDER/catalog.json") }
-        val covers = bundledNames.filter { it in bundledTitles }.associateWithTo(linkedMapOf()) { Cover(it, bundledTitles.getValue(it)) }
+        val bundled = bundledNames.filter { it in bundledTitles }.map { Cover(it, bundledTitles.getValue(it)) }
         val external = context.getExternalFilesDir(null)?.resolve(FOLDER)
-        if (external != null) {
+        // A v2 catalog is authoritative. Never merge legacy hb100 entries (stills,
+        // duplicates, or art without classification) back into the curated rotation.
+        val externalCovers = if (external == null) emptyList() else {
             val names = titles { external.resolve("catalog.json").inputStream() }
             external.listFiles()?.asSequence()
                 ?.filter { it.isFile && it.name in names && isImage(it.name) && it.length() in 1..MAX_FILE_BYTES }
                 ?.filter { file -> runCatching { isFullscreen { file.inputStream() } }.getOrDefault(false) }
                 ?.sortedBy { it.name }
                 ?.take(150)
-                ?.forEach { file -> covers[file.name] = Cover(file.name, names[file.name] ?: covers[file.name]?.title ?: name(file.name), file) }
+                ?.map { Cover(it.name, names.getValue(it.name), it) }
+                ?.toList().orEmpty()
         }
-        val updated = covers.values.toList()
+        val updated = externalCovers.ifEmpty { bundled }
         if (updated != catalog) remaining.clear()
         catalog = updated
         return updated
@@ -88,7 +91,11 @@ internal class KeyArt(private val context: Context) {
                 val item = entries.optJSONObject(index) ?: continue
                 val file = item.optString("file")
                 val title = item.optString("title").trim().take(120)
-                if (item.optBoolean("approvedFullscreen", false) && isImage(file) && title.isNotEmpty()) put(file, title)
+                val kind = item.optString("artworkKind")
+                val forbidden = Regex("(?i)fotograma|screencap|screenshot|episode still|captura de episodio")
+                if (item.optBoolean("approvedFullscreen", false) &&
+                    item.optInt("artworkSchema", 0) == 2 && kind in setOf("promotional_art", "original_illustration", "poster") &&
+                    !forbidden.containsMatchIn(title) && isImage(file) && title.isNotEmpty()) put(file, title)
             }
         }
     }.getOrDefault(emptyMap())
