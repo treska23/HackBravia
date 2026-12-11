@@ -1,0 +1,144 @@
+[
+  {
+    "file": "cyberpunk.jpg",
+    "title": "Cyberpunk: Edgerunners",
+    "url": "https://www.cyberpunk.net/build/images/edgerunners/top/cover-desktop%401x-76d278d6.jpg",
+    "source": "CD PROJEKT RED - web oficial",
+    "width": 1696,
+    "height": 954,
+    "approvedFullscreen": true,
+    "sha256": "68e44c343e62c40db12e555d5b88415c214371c30b66f9c13cb20a27a4480601"
+  },
+  {
+    "file": "evangelion.jpg",
+    "title": "Neon Genesis Evangelion",
+    "url": "https://i.blogs.es/70ff6a/evangelion-netflix/1200_630.jpg",
+    "source": "Arte promocional reproducido por Xataka",
+    "width": 1120,
+    "height": 630,
+    "approvedFullscreen": true,
+    "sha256": "1569e86b169d8ff8f4a2e761955607e6a21cdb8e34c99fdd875f39cbba008e8a"
+  },
+  {
+    "file": "ghost_shell.jpg",
+    "title": "Ghost in the Shell (1995)",
+    "url": "https://streamcoimg-a.akamaihd.net/000/387/914/387914-Banner-L2-b0d42f174b2490f995cdf833fa13967c.jpeg",
+    "source": "Stan - arte promocional de catalogo",
+    "width": 1920,
+    "height": 1080,
+    "approvedFullscreen": true,
+    "sha256": "01330b9067f13f902c8d85a7a50127b2de167dc98fbda737e067845c1d64b1f2"
+  },
+  {
+    "file": "blade_runner_2049.jpg",
+    "title": "Blade Runner 2049",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/22/74/30/22743053-5621-f51b-4eee-1e4aeef0298e/SPE_BLDRNR_DE_ARTWORK_DE-DE_3840x2160_1MJJEN000000E8.png/1200x630.jpg",
+    "source": "Apple TV Store - arte de catalogo Sony Pictures",
+    "width": 1120,
+    "height": 630,
+    "approvedFullscreen": true,
+    "sha256": "22731b9264cc68dd0902d88b6ae4edb939ecc4ce9e350467437ee393f05d68f5"
+  },
+  {
+    "file": "akira.jpg",
+    "title": "Akira",
+    "source": "Arte de catálogo de Apple TV basado en el cartel original",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/29/0f/7d/290f7d11-ee42-80a6-626e-096f031cfcbd/Akira_AppleUniversal_TVP_CoverArt.png/1920x1920bb.jpg",
+    "page": "https://tv.apple.com/us/movie/akira/umc.cmc.1qw1vvytz94vebdipefc4y3ey",
+    "width": 1920,
+    "height": 1080,
+    "approvedFullscreen": true,
+    "sha256": "0847a0f02d2238b0d44d6a17f5b6d70b69c09a9f21a51c1efa98b64a82c0ce11"
+  },
+  {
+    "file": "wicked_city.jpg",
+    "title": "Wicked City",
+    "source": "Arte promocional de Apple TV",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/rpb-h1E-1BL6OVBYJZ500g/1920x1920bb.jpg",
+    "page": "https://tv.apple.com/us/movie/wicked-city/umc.cmc.3z8kpowri0j39l04lk776y3pt",
+    "width": 1920,
+    "height": 1080,
+    "approvedFullscreen": true,
+    "sha256": "03b50baf6d46a7084bcc0124b4ac57c5c50cc503aa480ecf13eaf271ccc8da14"
+  },
+  {
+    "file": "ninja_scroll.jpg",
+    "title": "Ninja Scroll",
+    "source": "Arte promocional panorámico de Apple TV",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ec/76/4a/ec764ad0-f137-e8cd-ff45-d357ab215043/f08d8011-dbe5-4595-a16e-8b6f4ebfb706_NJS_Movie_3840x2160.jpg/1920x1920bb.jpg",
+    "page": "https://tv.apple.com/us/movie/ninja-scroll/umc.cmc.12rnzssjk7ros4f1x442d23dd",
+    "width": 1920,
+    "height": 1080,
+    "approvedFullscreen": true,
+    "sha256": "20236924e08bd64534f46ad1ec5f302682ef64a879b84b6969ea788d3dadcf80"
+  },
+  {
+    "file": "patlabor_the_movie.jpg",
+    "title": "Patlabor: The Movie",
+    "source": "Arte panorámico del catálogo oficial de Bandai Channel",
+    "url": "https://image2.b-ch.com/fix/1413h.png?impolicy=fitin&ww=960&hh=540",
+    "page": "https://www.b-ch.com/titles/1413/",
+    "width": 960,
+    "height": 540,
+    "approvedFullscreen": true,
+    "sha256": "a15e974f6b160a3a91601a0032b03593b07fe6cd659acac97a7d620479cc723b"
+  },
+  {
+    "file": "gunbuster.jpg",
+    "title": "Gunbuster",
+    "source": "Ilustración panorámica archivada en Kitsu",
+    "url": "https://media.kitsu.app/anime/cover_images/841/original.jpg",
+    "page": "https://kitsu.app/anime/top-wo-nerae",
+    "width": 1920,
+    "height": 1080,
+    "approvedFullscreen": true,
+    "sha256": "197de9fac207548076c2564231d09f95a5ac16a63ecb4ac0de6ade3a88a828dc"
+  },
+  {
+    "file": "fist_of_the_north_star.jpg",
+    "title": "El puño de la estrella del norte · anime clásico",
+    "source": "Carátula de la serie archivada en Kitsu",
+    "url": "https://media.kitsu.app/anime/cover_images/857/original.jpg",
+    "page": "https://kitsu.app/anime/hokuto-no-ken",
+    "width": 1408,
+    "height": 792,
+    "approvedFullscreen": true,
+    "sha256": "99f07219a755cb7a1cfe8764dac3206994b6b0f31c4508e5314045167b5c24f6",
+    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior"
+  },
+  {
+    "file": "perfect_blue.jpg",
+    "title": "Perfect Blue",
+    "source": "Arte de la reedición 4K de GKIDS, archivado en Kitsu",
+    "url": "https://media.kitsu.app/anime/cover_images/400/original.jpg",
+    "page": "https://kitsu.app/anime/perfect-blue",
+    "width": 1232,
+    "height": 693,
+    "approvedFullscreen": true,
+    "sha256": "c999cd4d097bea6911fbc105ab54e8fa4f7385bb50eacfab90fec4837625f45b",
+    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior"
+  },
+  {
+    "file": "appleseed.jpg",
+    "title": "Appleseed · arte de la adaptación",
+    "source": "Ilustración promocional archivada en Kitsu",
+    "url": "https://media.kitsu.app/anime/cover_images/834/original.jpeg",
+    "page": "https://kitsu.app/anime/appleseed",
+    "width": 1152,
+    "height": 648,
+    "approvedFullscreen": true,
+    "sha256": "96e493a47eab37a378e45ea718f963024b8bf5b1a42ed809dc8d36a890a9d0b8",
+    "framing": "Recorte sin ampliación ni deformación desde el archivo local anterior"
+  },
+  {
+    "file": "memories.jpg",
+    "title": "Memories",
+    "source": "Ilustración de la edición en Blu-ray en formato panorámico, archivada en Kitsu",
+    "url": "https://media.kitsu.app/anime/cover_images/1311/original.jpg",
+    "page": "https://kitsu.app/anime/memories",
+    "width": 1280,
+    "height": 720,
+    "approvedFullscreen": true,
+    "sha256": "086783151b3af88d27ca244f255e63e766818262ac3fe591852ae6f1edc0f973"
+  }
+]

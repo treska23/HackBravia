@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- View.setTag(int, Object) requires an app-owned resource ID, not android.R.id.*. -->
+    <item type="id" name="keyart_loading" />
+</resources>

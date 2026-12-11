@@ -1,0 +1,8 @@
+# v0.8.5 — recuperar el banner y ampliar colección
+Base exacta: ZIP v084 proporcionado por Rubén, no v083 ni el README vacío de GitHub. versionCode 14.
+
+La acción del banner está al pie de un FrameLayout del 57% de la pantalla. Antes el foco pedía a Android mostrar solo el rectángulo de esa acción, que ya podía verse con el banner recortado. Ahora el foco del primer elemento y ARRIBA en el primer elemento fuerzan scrollTo(0,0) después de la navegación. No se aplica a las filas inferiores. Inicio lateral, Atrás y selección de portada devuelven arriba. Se mantienen los proveedores, OAuth, DFlix, historial, cuadrícula y rotación de 300.000 ms de v084.
+
+13 fondos físicos, comprobados por SHA-256 y 16:9: nueve originales, El puño de la estrella del norte (anime clásico), Perfect Blue, Appleseed (adaptación, no manga de Shirow) y Memories. Los cuatro añadidos proceden de los archivos locales anteriores. No se han ampliado artificialmente. El archivo portadas-candidatas.json contiene 19 URL de imágenes encontradas en la búsqueda; ampliar-portadas.ps1 las intenta descargar en Windows, verifica formato y resolución real (al menos 1280x720 tras recorte), evita duplicados exactos y limita el tamaño de salida a 1920x1080. No modifica la TV. No se han descargado ni verificado los 19 originales desde este entorno sin acceso de red directo; pueden rechazarse por dimensiones o servidor. Las previsualizaciones web no sustituyen la comprobación visual a resolución completa. La colección local es personal, no redistribuir arte sin permiso.
+
+Pruebas físicas y compilación Android pendientes en el PC; no se ha tocado ningún dispositivo ni cuenta. No instalar el APK de DFlix ni alterar HOME.
