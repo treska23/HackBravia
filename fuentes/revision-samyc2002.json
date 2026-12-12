@@ -1,0 +1,59 @@
+{
+  "repository": "Samyc2002/Anime-Wallpapers",
+  "reviewed": [
+    {
+      "path": "wp1809896-one-punch-man-wallpapers.jpg",
+      "sha": "d8363e50a5a182b54ae3856875c3c98fb6c07d79",
+      "title": "One Punch Man",
+      "width": 1680,
+      "height": 1050,
+      "status": "artwork_candidate",
+      "note": "Illustrated composition, not a raw still; author and official status not verified."
+    },
+    {
+      "path": "wp1809916-one-punch-man-wallpapers.jpg",
+      "sha": "48d737ad536bd84b3f5552dd654b8947caa6494e",
+      "title": "One Punch Man",
+      "width": 1920,
+      "height": 1200,
+      "status": "artwork_candidate",
+      "note": "Painted composition, not a raw still; author and official status not verified."
+    },
+    {
+      "path": "wp1809893-one-punch-man-wallpapers.jpg",
+      "status": "rejected",
+      "note": "Predominantly black, minimal subject."
+    },
+    {
+      "path": "AqflZ7R-akatsuki-wallpaper-hd.jpg",
+      "status": "rejected",
+      "note": "Collage with black margins."
+    },
+    {
+      "path": "black-anime-gojo-saturo-8jr0gsvlflja9xf8.jpeg",
+      "status": "rejected",
+      "note": "Vertical phone wallpaper."
+    },
+    {
+      "path": "black-and-white-versions-of-kaneki-tokyo-ghoul-bbbyhnbfn08tnv78.jpg",
+      "status": "rejected",
+      "note": "Mostly empty, simple character composition."
+    },
+    {
+      "path": "wp2301699-anime-4k-wallpapers.jpg",
+      "status": "unverified",
+      "note": "Illustrated fantasy landscape; anime title and provenance uncertain."
+    },
+    {
+      "path": "wp2301624-anime-4k-wallpapers.jpg",
+      "status": "rejected",
+      "note": "Watermarked and official status unknown."
+    },
+    {
+      "path": "484421-your-lie-in-april-wallpaper.jpg",
+      "status": "unverified",
+      "note": "Panoramic anime image, but provenance and classification as original art versus still-derived image uncertain."
+    }
+  ],
+  "rules": "Only approved visual artwork, no stills, no duplicates, no black bars or distorted crops; never assert official status without evidence. Index entries are not approved artworks."
+}
